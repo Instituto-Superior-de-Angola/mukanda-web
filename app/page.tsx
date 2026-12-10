@@ -106,7 +106,7 @@ export default function HomePage() {
               <ul className="mt-10 pt-6 border-t border-line grid grid-cols-1 sm:grid-cols-3 gap-6 text-2xs">
                 <li>
                   <span className="block uppercase tracking-kicker text-ink-muted">Referencial</span>
-                  <span className="block mt-1 text-[0.8125rem] text-ink">{dict.hero.trustDigComp}</span>
+                  <span className="block mt-1 text-[0.8125rem] text-ink">{dict.hero.trustReferencial}</span>
                 </li>
                 <li>
                   <span className="block uppercase tracking-kicker text-ink-muted">Método</span>

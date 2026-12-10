@@ -18,7 +18,7 @@ export default function DiagnosticoPage() {
         meta={[
             { label: 'Itens', value: '15 questões calibradas' },
             { label: 'Duração', value: '8 a 12 minutos' },
-            { label: 'Referencial', value: 'DigComp 2.2 adaptado' },
+            { label: 'Referencial', value: 'AngoComp · 5 dimensões' },
             { label: 'Dados', value: 'Processados no seu navegador' },
         ]}
       />
@@ -36,7 +36,7 @@ export default function DiagnosticoPage() {
 
           <div className="card p-4 flex items-start gap-2.5">
             <Award className="w-4 h-4 text-mukanda-gold shrink-0 mt-0.5" />
-            <span><strong>Referencial Científico:</strong> Itens calibrados com base na matriz psicométrica do DigComp 2.2.</span>
+            <span><strong>Referencial Científico:</strong> Itens alinhados com as cinco dimensões e os oito níveis de proficiência (A1–C2) do AngoComp.</span>
           </div>
 
           <div className="card p-4 flex items-start gap-2.5">

@@ -12,7 +12,7 @@ export default function TimelineGantt() {
     {
       code: "WP1",
       title: "Diagnóstico de Linha de Base",
-      period: "Mês 01 – Mês 09 (Setembro 2026 – Maio 2027)",
+      period: "Mês 05 – Mês 13 (Janeiro 2027 – Setembro 2027)",
       status: "Planeado",
       statusColor: "bg-subtle text-ink border-line-strong",
       leader: "Investigador Sénior — Sociologia",
@@ -26,7 +26,7 @@ export default function TimelineGantt() {
     {
       code: "WP2",
       title: "Construção e Validação do AngoComp",
-      period: "Mês 06 – Mês 15 (Fevereiro 2027 – Novembro 2027)",
+      period: "Mês 10 – Mês 19 (Junho 2027 – Março 2028)",
       status: "Planeado",
       statusColor: "bg-subtle text-ink border-line-strong",
       leader: "Investigador Sénior — Ciências da Educação",
@@ -40,7 +40,7 @@ export default function TimelineGantt() {
     {
       code: "WP3",
       title: "Ensaio Comparado de Intervenções",
-      period: "Mês 16 – Mês 30 (Dezembro 2027 – Fevereiro 2029)",
+      period: "Mês 20 – Mês 34 (Abril 2028 – Junho 2029)",
       status: "Planeado",
       statusColor: "bg-subtle text-ink border-line-strong",
       leader: "Investigador Sénior — Ciências da Educação",
@@ -54,7 +54,7 @@ export default function TimelineGantt() {
     {
       code: "WP4",
       title: "Escalamento Controlado e Certificação",
-      period: "Mês 24 – Mês 42 (Agosto 2028 – Fevereiro 2030)",
+      period: "Mês 28 – Mês 46 (Dezembro 2028 – Junho 2030)",
       status: "Planeado",
       statusColor: "bg-subtle text-ink border-line-strong",
       leader: "Coordenador de Trabalho de Campo",

@@ -49,7 +49,7 @@ export default function MarcaPage() {
    */
   const colors = [
     { name: "Terracota Mukanda", hex: "#C2410C", web: "#A9543A", pantone: "7580 C", cmyk: "0, 80, 100, 15", meaning: "Terra ancestral, calor humano, rito tradicional" },
-    { name: "Índigo Digital", hex: "#0F2C59", web: "#1C3557", pantone: "281 C", cmyk: "100, 85, 30, 25", meaning: "Rigor científico, soberania de dados, confiança" },
+    { name: "Índigo Digital", hex: "#0F2C59", web: "#1C3557", pantone: "281 C", cmyk: "100, 85, 30, 25", meaning: "Rigor científico, protecção de dados, confiança" },
     { name: "Ouro Solar", hex: "#F59E0B", web: "#A07B2C", pantone: "137 C", cmyk: "0, 40, 100, 0", meaning: "Excelência, validação psicométrica, certificação" },
     { name: "Verde Futuro", hex: "#059669", web: "#2F6F55", pantone: "7725 C", cmyk: "85, 10, 75, 5", meaning: "Inclusão, esperança e impacto societal" }
   ];

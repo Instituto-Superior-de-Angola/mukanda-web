@@ -12,7 +12,7 @@
 Este repositório contém a plataforma web oficial do **Projecto Mukanda**, uma investigação aplicada de escala nacional destinada a diagnosticar, avaliar psicometricamente e certificar a literacia digital da população angolana em 3 províncias piloto (**Luanda, Huíla e Uíge**).
 
 ### 🚀 Funcionalidades Principais:
-1. **Apresentação Institucional & Filosofia Mukanda:** História, fundamentação no referencial europeu *DigComp 2.2*, epistemologia dos *Tusona* e os 6 pacotes de trabalho (WP1 a WP6).
+1. **Apresentação Institucional & Filosofia Mukanda:** História, o Quadro Angolano de Competências Digitais (*AngoComp*), epistemologia dos *Tusona* e os 6 pacotes de trabalho (WP1 a WP6).
 2. **Painel de Transparência & Entregáveis:** Acompanhamento público em tempo real de metas, cronograma de 48 meses (2026–2029), princípios FAIR e salvaguardas éticas/confidenciais.
 3. **Auto-Diagnóstico AngoComp Online:** Ferramenta interactiva com 15 itens calibrados nas 5 dimensões de competência, cálculo de pontuação instantâneo, feedback pedagógico e classificação por níveis (A1 a C2).
 4. **Portal de Recrutamento & Convocatórias:** Formulário digital com validação para inquiridores de campo, formadores multiplicadores e assistentes estatísticos com emissão de código de rastreio (`MUK-CAND-2026-XXXX`).

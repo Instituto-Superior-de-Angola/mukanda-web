@@ -28,7 +28,7 @@ export default function SobrePage() {
       name: "Comité Científico Internacional (CCI)",
       role: "Peritos Independentes & Painel Delphi",
       institution: "Peritos externos independentes, a constituir",
-      focus: "Validação Cruzada do AngoComp com o DigComp 2.2 e Padrões Globais",
+      focus: "Validação Psicométrica do AngoComp e Comparabilidade Internacional",
       badge: "Validação Internacional"
     }
   ];
@@ -87,7 +87,7 @@ export default function SobrePage() {
               <ul className="text-xs text-ink-soft space-y-2 list-disc pl-4">
                 <li>População geral de Angola com foco em 3 províncias: Luanda, Huíla e Uíge.</li>
                 <li>Certificação directa de 2.500 cidadãos e 120 formadores multiplicadores.</li>
-                <li>Adaptação do DigComp 2.2, painel Delphi e criação do Índice ILDA.</li>
+                <li>Construção do Quadro AngoComp, painel Delphi e criação do Índice ILDA.</li>
                 <li>48 meses de execução, com plano de gestão de dados FAIR e financiamento diversificado.</li>
               </ul>
             </div>
