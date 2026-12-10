@@ -65,7 +65,7 @@ export interface TranslationDictionary {
     description: string;
     ctaDiagnostic: string;
     ctaTransparency: string;
-    trustDigComp: string;
+    trustReferencial: string;
     trustFAIR: string;
     cardTitle: string;
     cardBadge: string;
@@ -173,6 +173,18 @@ export interface TranslationDictionary {
     q5: string;
     restart: string;
     enrollCall: string;
+  };
+  fieldProgress: {
+    kicker: string;
+    title: string;
+    description: string;
+    received: string;
+    target: string;
+    planned: string;
+    lastSubmission: string;
+    notStarted: string;
+    unavailable: string;
+    source: string;
   };
   recruitmentPage: {
     kicker: string;

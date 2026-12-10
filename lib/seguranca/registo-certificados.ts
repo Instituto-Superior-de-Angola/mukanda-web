@@ -2,7 +2,7 @@
  * Registo de certificados AngoComp.
  *
  * ESTADO ACTUAL — DEMONSTRAÇÃO. O registo real de certificados só passa a existir com a
- * certificação dos 2.500 cidadãos no WP4 (2028–2029). Até lá, este módulo serve um conjunto
+ * certificação dos 2.500 cidadãos no WP4 (Dezembro 2028 – Junho 2030). Até lá, este módulo serve um conjunto
  * **fechado** de registos de demonstração.
  *
  * Regra de segurança que o governa: a validade de um certificado nunca é inferida do

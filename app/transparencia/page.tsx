@@ -3,6 +3,7 @@
 import React from 'react';
 import PageHeader from '@/components/PageHeader';
 import TimelineGantt from '@/components/TimelineGantt';
+import ProgressoCampo from '@/components/ProgressoCampo';
 import { ShieldCheck, Lock, Eye, FileCheck2, Database } from 'lucide-react';
 import { useTranslation } from '@/lib/i18n/LanguageContext';
 
@@ -96,6 +97,9 @@ export default function TransparenciaPage() {
           </div>
 
         </div>
+
+        {/* Progresso do trabalho de campo do WP1 (KoboToolbox, só agregados) */}
+        <ProgressoCampo />
 
         {/* 2. Cronograma de Execução e Pacotes de Trabalho */}
         <div className="space-y-6">

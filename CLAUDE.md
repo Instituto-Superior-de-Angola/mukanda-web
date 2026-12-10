@@ -21,6 +21,8 @@ app/                    Rotas (App Router) e rotas de API
 components/             Componentes de interface
 lib/i18n/               Traduções: pt · umb · kmb · kkg
 lib/seguranca/          Validação de entrada, mascaramento de dados, registo de certificados
+lib/kobo/               Cliente KoboToolbox só de servidor (agregados do campo do WP1)
+docs/                   Documentação técnica (integração KoboToolbox: docs/KOBOTOOLBOX.md)
 scripts/                Verificadores executados no CI
 public/assets/          Cópias dos activos de marca (fonte: ../identidade_visual/assets/)
 ```
@@ -77,6 +79,8 @@ de inventar termos; assinalar no PR as traduções que carecem de validação po
   mascarado antes de sair (`mascararBI`).
 - A validade de um certificado **nunca** é inferida do formato do código: vem de
   `lib/seguranca/registo-certificados.ts`.
+- O token do KoboToolbox só existe no servidor (`lib/kobo/`); nunca `NEXT_PUBLIC_`, nunca
+  no repositório. Do Kobo só saem contagens agregadas — ver [`docs/KOBOTOOLBOX.md`](docs/KOBOTOOLBOX.md).
 - Cabeçalhos de segurança vivem em `next.config.mjs` — não os enfraquecer para «destravar» algo.
 - Carregar a skill [`auditoria-seguranca`](../.claude/skills/auditoria-seguranca/SKILL.md) antes de fechar o PR.
 
@@ -105,7 +109,7 @@ verificações obrigatórias, e não num workflow posterior.
 
 | Item | Estado |
 | :--- | :--- |
-| Registo de certificados em memória, conjunto fechado de demonstração | até ao WP4 (2028–2029) |
+| Registo de certificados em memória, conjunto fechado de demonstração | até ao WP4 (Dez. 2028 – Jun. 2030) |
 | Candidaturas acusadas mas não persistidas | persistência entra com o WP1 |
 | Limitação de frequência em memória (por instância) | mitigação na borda quando houver persistência |
 | Desvios D-01 (paleta de ecrã) e D-02 (tipografia display) | pendentes de homologação — ver skill `identidade-visual` §7 |
